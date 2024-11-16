@@ -21,7 +21,7 @@
   * [Graph-Based Recommendation Systems](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Job-Application-and-Matching-Platform/wiki/_new#graph-based-recommendation-systems)
   * [Transformer-Based Models (BERT, GPT-4)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Job-Application-and-Matching-Platform/wiki/_new#transformer-based-models-bert-gpt-4)
 * [Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Job-Application-and-Matching-Platform/wiki/_new#conclusion)
-[ References](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Job-Application-and-Matching-Platform/wiki/_new#references)
+* [ References](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Job-Application-and-Matching-Platform/wiki/_new#references)
 ## Abstract
 This literature review examines the development of an AI-powered job matching platform designed to provide a more balanced and comprehensive job matching process, integrating both technical skills and soft skills. Most existing platforms focus predominantly on candidates' academic achievements and technical competencies, neglecting critical qualities like leadership, work experience, and interpersonal skills. The goal of this project is to enhance job matching by integrating a comprehensive profile analysis that considers both hard and soft skills. This review investigates the use of machine learning-based recommender systems, AI-powered search engines, and user interaction features in job matching processes, identifies gaps in current solutions, and outlines key research directions.
 ## Introduction
