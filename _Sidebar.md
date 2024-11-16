@@ -1,3 +1,3 @@
 - [Home](Home)
-- [Work Plan](Work-Plan)
+- [Project Work Plan](Project-Work-Plan)
 - [Literature Review](Literature-Review)
