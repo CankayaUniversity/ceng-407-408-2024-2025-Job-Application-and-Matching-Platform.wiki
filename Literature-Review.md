@@ -1,4 +1,4 @@
-# Literature Review
+
 ## Table of Contents
 * [Table of Contents](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Job-Application-and-Matching-Platform/wiki/_new#table-of-contents)
 * [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Job-Application-and-Matching-Platform/wiki/_new#abstract)
