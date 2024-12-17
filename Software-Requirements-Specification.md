@@ -1,26 +1,26 @@
 ## Table of Contents
 
-- 1. INTRODUCTION
-   - 1.1 Purpose
-   - 1.2 Scope of Project
-   - 1.3 Glossary
-   - 1.4 References
-   - 1.5 Overview of the Document
-- 2. OVERALL DESCRIPTION
-- 3. REQUIREMENTS SPECIFICATION
-   - 3.1 External Interface Requirements
-      - 3.1.1. User interfaces
-      - 3.1.2. Hardware interfaces
-      - 3.1.3. Software interfaces
-      - 3.1.4. Communications interfaces
-   - 3.2 Functional Requirements
-      - 3.2.1. User Registration and Login Use Case
-      - 3.2.2. The Menu Use Case for Employer and Job Seeker
-      - 3.2.3. AI Job Matching System Use Case
-      - 3.2.4. Profile Management Use Case
-   - 3.3 Performance Requirement
-   - 3.4 Software System attributes
-   - 3.5 Safety Requirement
+- [1. INTRODUCTION](#1-introduction)
+   - [1.1 Purpose](#11-purpose)
+   - [1.2 Scope of Project](#12-scope-of-project)
+   - [1.3 Glossary](#13-glossary)
+   - [1.4 References](#14-references)
+   - [1.5 Overview of the Document](#15-overview-of-the-document)
+- [2. OVERALL DESCRIPTION](#2-overall-description)
+- [3. REQUIREMENTS SPECIFICATION](#3-requirements-specification)
+   - [3.1 External Interface Requirements](#31-external-interface-requirements)
+      - [3.1.1. User interfaces](#311-user-interfaces)
+      - [3.1.2. Hardware interfaces](#312-hardware-interfaces)
+      - [3.1.3. Software interfaces](#313-software-interfaces)
+      - [3.1.4. Communications interfaces](#314-communications-interfaces)
+   - [3.2 Functional Requirements](#32-functional-requirements)
+      - [3.2.1. User Registration and Login Use Case](#321-user-registration-and-login-use-case)
+      - [3.2.2. The Menu Use Case for Employer and Job Seeker](#322-the-menu-use-case-for-employer-and-job-seeker)
+      - [3.2.3. AI Job Matching System Use Case](#323-ai-job-matching-system-use-case)
+      - [3.2.4. Profile Management Use Case](#324-profile-management-use-case)
+   - [3.3 Performance Requirement](#33-performance-requirement)
+   - [3.4 Software System attributes](#34-software-system-attributes)
+   - [3.5 Safety Requirement](#35-safety-requirement)
 
 
 ## 1. INTRODUCTION
