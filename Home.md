@@ -1,12 +1,21 @@
-Team Members 
+### Team Members 
 
-* Cem Sarıdoğan 202011065 
-* Emir Cüneyt Şanlı 202011043 
-* Tuğba Yükselen 202111062 
-* İrem Güngör 202111040 
-* Ali Özen 201911409
+| **Team Members**       | **Student Numbers** | **GitHub**                                  |
+|------------------------|---------------------|---------------------------------------------|
+| **Cem Sarıdoğan**      | 202011065           |[cemsrdgn](https://github.com/cemsrdgn)      |
+| **Emir Cüneyt Şanlı**  | 202011043           |[emircsanli](https://github.com/emircsanli)  |
+| **Tuğba Yükselen**     | 202111062           |[tgbyksln](https://github.com/tgbyksln)      |
+| **İrem Güngör**        | 202111040           |[iremgngr](https://github.com/iremgngr)      |
+| **Ali Özen**           | 201911409           |[alioznn](https://github.com/alioznn)        |
 
-Advisor: 
-* Faris Serdar Taşel
+### Advisor:  
+- Faris Serdar Taşel
 
-See sidebar for available documents.
+### Project Webpage  
+- [Job Application and Matching Platform](https://cemsrdgn.wixsite.com/project-website)
+
+
+**See sidebar for available documents.**
+
+
+
