@@ -1,6 +1,6 @@
 - [Home](Home)
 - [Project Work Plan](Project-Work-Plan)
 - [Literature Review](Literature-Review)
-- [Software Requirements Specification](Software-Requirements-Specification)
+- [Software Requirements Specification (SRS)](Software-Requirements-Specification)
 - [Project Webpage](Project-Webpage)
-- [Software Design Description](Software-Design-Description)
+- [Software Design Description (SDD)](Software-Design-Description)
