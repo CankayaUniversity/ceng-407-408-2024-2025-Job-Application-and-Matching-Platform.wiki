@@ -1,5 +1,3 @@
-For the word document: [Software Design Description.docx](https://github.com/user-attachments/files/18263640/SDD.1.docx)
-
 ## Table of Contents  
 
 - [1. INTRODUCTION](#1-introduction)
