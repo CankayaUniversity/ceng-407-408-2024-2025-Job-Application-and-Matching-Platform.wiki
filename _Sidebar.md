@@ -3,4 +3,4 @@
 - [Literature Review](Literature-Review)
 - [Software Requirements Specification (SRS)](Software-Requirements-Specification)
 - [Project Webpage](Project-Webpage)
-- [Software Design Description (SDD)](Software-Design-Description)
+- [Software Design Description (SDD)](Software-Design-Description-(SDD))
