@@ -7,8 +7,8 @@
    - [1.4 Overview of Document](#14-overview-of-document)
    - [1.5 Motivation](#15-motivation)
 - [2. ARCHITECTURE DESIGN](#2-architecture-design)
-   - [2.1 Simulation Design Approach](#21-simulation-design-approach)
-   - [2.2 Architecture Design of Simulation](#22-architecture-design-of-simulation)
+   - [2.1 Core Architecture Design](#21-core-architecture-design)
+   - [2.2 Deployment Architecture Design](#22-deployment-architecture-design)
    - [2.3 Activity Diagram](#23-activity-diagram)
 - [3. USE CASE REALIZATIONS](#3-use-case-realizations)
    - [3.1 Brief Description](#31-brief-description)
@@ -18,7 +18,6 @@
 - [4. ENVIRONMENT](#4-environment)
    - [4.1 Modeling Environment](#41-modeling-environment)
 - [5. REFERENCES](#5-references)
-
 
 # 1. INTRODUCTION 
 
@@ -151,53 +150,72 @@ engineering sector. Its innovative features and user-centric design
 ensure a transformative impact on the recruitment landscape, promoting
 fairness, transparency, and efficiency.
 
-# 2. ARCHITECTURE DESIGN 
+# 2. ARCHITECTURE DESIGN
 
-## 2.1 Simulation Design Approach 
+The project follows a layered architecture approach, which enhances
+modularity, scalability, and maintainability. Each layer has a distinct
+responsibility, ensuring that the system is well-organized and easy to
+extend.
 
-The **Job Application and Matching Platform** is designed following a
-modular and layered architecture approach, ensuring scalability,
-maintainability, and efficient performance. The design adopts best
-practices in software engineering and emphasizes loose coupling and
-high cohesion among components.
+## 2.1 Core Architecture Design 
 
-**Key Principles of the Design:**
 
-1.  **Layered Architecture:** The system is divided into distinct layers
-    to separate concerns, enabling independent development and
-    maintenance. These layers include:
+1.  **Core Layer:**
 
-    - **Presentation Layer**: Handles user interfaces and interactions.
+    - The Core Layer contains fundamental components and definitions used
+across the project, ensuring consistency and reducing code duplication.
 
-    - **Application Layer**: Manages core business logic and processes.
 
-    - **Data Layer**: Responsible for data storage, retrieval, and
-      management.
+2.  **Entity Layer:**
 
-2.  **Scalability:** The architecture supports horizontal and vertical
-    scaling to accommodate increasing user loads.
+    - The Entity Layer defines data models mapped to database tables using
+JPA, serving as the backbone for business operations.
 
-3.  **Modularity:** Each module or component is self-contained,
-    promoting reusability and easier debugging.
+3.  **Business Layer:**
 
-4.  **Security:** Built-in mechanisms for data encryption, secure
-    communication (HTTPS), and compliance with GDPR/KVKK.
+    - The Business Layer manages core business logic, acting as an
+intermediary between the Entity Layer and the Presentation Layer. It
+ensures consistent application of business rules and correct data
+processing.
 
-5.  **Adaptability:** The design supports future enhancements, such as
-    adding new features or integrating with external APIs.
+4.  **Presentation Layer:**
 
-The architecture employs agile development methodologies, ensuring
-iterative enhancements and continuous integration.
+    - The Presentation Layer, developed using React.js, provides a dynamic and
+responsive user experience, interacting with backend services via
+RESTful APIs.
+
+5.  **Database Layer:**
+
+    - The Database Layer, powered by PostgreSQL, is optimized for complex
+queries and ensures data integrity through enforced constraints and
+relationships [ [3] ](#5-references)
+
+6.  **External APIs and Services:**
+
+    - The system integrates with external services such as AWS SES, Gmail API
+for email notifications, ElasticSearch for advanced search capabilities [ [6] ](#5-references), and WebSocket for real-time communication.
+
+7.  **Deployment Environment:**
+
+    - The deployment environment leverages cloud platforms like AWS or Google
+Cloud for scalability and high availability, with Docker ensuring
+consistent deployments.
+
+This architecture ensures a robust, scalable, and maintainable system,
+capable of supporting future growth and feature additions.
 
 ## Class Diagram 1  
-
-![image](https://github.com/user-attachments/assets/40d959f8-eafd-41f5-97a6-a550ff67246d)
+![class_diagram_1 1](https://github.com/user-attachments/assets/36a542dd-068b-41c9-8d61-1188c3433d96) 
+ 
+**To view the diagram more clearly, you can [download the PNG file here](https://github.com/user-attachments/assets/36a542dd-068b-41c9-8d61-1188c3433d96).**
 
 ## Class Diagram 2 
 
-![image](https://github.com/user-attachments/assets/0fcf8311-708f-4e2d-bbbc-8f45adda7e99)
+![download](https://github.com/user-attachments/assets/0fbeca1d-0f22-48dc-a767-27f8a78c2d4e)  
 
-## 2.2 Architecture Design of Simulation 
+**To view the diagram more clearly, you can [download the PNG file here](https://github.com/user-attachments/assets/0fbeca1d-0f22-48dc-a767-27f8a78c2d4e).**
+
+## 2.2 Deployment Architecture Design
 
 The architecture comprises the following main components:
 
@@ -261,9 +279,9 @@ The architecture comprises the following main components:
     - Implements containerization with Docker for consistent deployments
       across environments.
 
-This architecture ensures a seamless experience for users while
-maintaining a robust and flexible backend to support future growth and
-feature additions.
+This deployment architecture ensures a seamless experience for users
+while maintaining a robust and flexible backend to support future growth
+and feature additions.
 
 ## 2.3 Activity Diagram 
 ![Blank diagram](https://github.com/user-attachments/assets/c514c01e-8076-4616-b14a-ecc631cef4bc)
