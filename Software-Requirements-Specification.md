@@ -21,7 +21,7 @@
    - [3.3 Performance Requirement](#33-performance-requirement)
    - [3.4 Software System attributes](#34-software-system-attributes)
    - [3.5 Safety Requirement](#35-safety-requirement)
-
+- [4. REFERENCES](#4-references)
 
 ## 1. INTRODUCTION
 
@@ -95,7 +95,7 @@ functionalities will require external integration in future versions.
 
 #### 2.1.3 Development Methodology
 
-The project will follow the **Scrum Agile Development Methodology**, enabling iterative
+The project will follow the **Scrum Agile Development Methodology** [[1]](https://www.inflectra.com/Solutions/Methodologies/Scrum.aspx#:~:text=Scrum%20is%20a%20lightweight%20software,rather%20than%20documentation%20and%20prediction.), enabling iterative
 development and continuous feedback. Key features of this methodology include:
 
 - **Sprints:** Dividing the development cycle into 2-3 week increments.
@@ -594,7 +594,7 @@ the system.
 
 - User data must not be shared with third parties without explicit consent.
 - Users must have the ability to view, edit, or delete their account information (compliance
-    with GDPR/KVKK).
+    with GDPR/KVKK)[[2]](https://www.kvkk.gov.tr/Icerik/6649/Personal-Data-Protection-Law).
 - User activity should only be tracked anonymously for performance improvements and error
     detection.
 
@@ -621,5 +621,6 @@ the system.
     guide users.
 - Backup and recovery plans must be tested regularly to ensure their functionality.
 
-
-
+## 4. REFERENCES
+-[1] "[Scrum: A Lightweight Software Development Framework.](https://www.inflectra.com/Solutions/Methodologies/Scrum.aspx#:~:text=Scrum%20is%20a%20lightweight%20software,rather%20than%20documentation%20and%20prediction.)"
+-[2] [ KVKK. "Personal Data Protection Law." KVKK](https://www.kvkk.gov.tr/Icerik/6649/Personal-Data-Protection-Law)
