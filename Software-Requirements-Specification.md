@@ -622,5 +622,5 @@ the system.
 - Backup and recovery plans must be tested regularly to ensure their functionality.
 
 ## 4. REFERENCES
--[1] "[Scrum: A Lightweight Software Development Framework.](https://www.inflectra.com/Solutions/Methodologies/Scrum.aspx#:~:text=Scrum%20is%20a%20lightweight%20software,rather%20than%20documentation%20and%20prediction.)"
--[2] [ KVKK. "Personal Data Protection Law." KVKK](https://www.kvkk.gov.tr/Icerik/6649/Personal-Data-Protection-Law)
+* [1] "[Scrum: A Lightweight Software Development Framework.](https://www.inflectra.com/Solutions/Methodologies/Scrum.aspx#:~:text=Scrum%20is%20a%20lightweight%20software,rather%20than%20documentation%20and%20prediction.)"
+* [2] [ KVKK. "Personal Data Protection Law." KVKK](https://www.kvkk.gov.tr/Icerik/6649/Personal-Data-Protection-Law)
