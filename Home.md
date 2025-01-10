@@ -8,7 +8,7 @@ This project aims to develop a web platform that connects job seekers with emplo
 - [Software Requirements Specification (SRS)](Software-Requirements-Specification)
 - [Project Webpage](https://cemsrdgn.wixsite.com/project-website)
 - [Software Design Description (SDD)](Software-Design-Description-(SDD))
-
+- [Project Report](Documents/JobApplicationProjectReport.pdf)
 ### Team Members 
 
 | **Team Members**       | **Student Numbers** | **GitHub**                                  |
