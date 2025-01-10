@@ -4,3 +4,4 @@
 - [Software Requirements Specification (SRS)](Software-Requirements-Specification)
 - [Project Webpage](Project-Webpage)
 - [Software Design Description (SDD)](Software-Design-Description-(SDD))
+- [Project Report](Project-Report)
