@@ -10,6 +10,7 @@ This project aims to develop a web platform that connects job seekers with emplo
 - [Software Design Description (SDD)](Software-Design-Description-(SDD))
 - [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Job-Application-and-Matching-Platform/blob/c2431d6a2bf2be8de7b1a6ce608f243636954be5/Documents/JobApplicationProjectReport.pdf)
 - [Project Presentation](Project-Presentation)
+- [Test Plan Document](Test-Plan-Document)
 ### Team Members 
 
 | **Team Members**       | **Student Numbers** | **GitHub**                                  |
