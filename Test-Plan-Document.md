@@ -1,16 +1,16 @@
 ## Table of Contents  
-- [6.1 INTRODUCTION](#61-introduction)  
+- [1. INTRODUCTION](#61-introduction)  
   - [Version Control](#version-control)  
   - [Overview](#overview)  
   - [Scope](#scope)  
   - [Terminology](#terminology)  
-- [6.2 FEATURES TO BE TESTED](#62-features-to-be-tested)  
-- [6.3 ITEM PASS/FAIL CRITERIA](#63-item-passfail-criteria)  
+- [2. FEATURES TO BE TESTED](#62-features-to-be-tested)  
+- [3. ITEM PASS/FAIL CRITERIA](#63-item-passfail-criteria)  
   - [Pass Criteria](#pass-criteria)  
   - [Fail Criteria](#fail-criteria)  
   - [Exit Criteria](#exit-criteria)  
-- [6.4 REFERENCES](#64-references)  
-- [6.5 TEST DESIGN SPECIFICATIONS](#65-test-design-specifications)  
+- [4. REFERENCES](#64-references)  
+- [5. TEST DESIGN SPECIFICATIONS](#65-test-design-specifications)  
   - [1. Authentication (User Verification Module)](#1-authentication-user-verification-module)  
   - [2. Profile Management](#2-profile-management)  
   - [3. Job Advertisement Module](#3-job-advertisement-module)  
@@ -19,7 +19,7 @@
   - [6. Admin Panel](#6-admin-panel)  
   - [7. Messaging & Appointment](#7-messaging-appointment)  
   - [8. Email Service](#8-email-service)  
-- [6.6 DETAILED TEST CASES](#66-detailed-test-cases)  
+- [6. DETAILED TEST CASES](#66-detailed-test-cases)  
   - [Authentication Module](#authentication-module)  
   - [Profile Management](#profile-management)  
   - [Job Advertisement](#job-advertisement)  
@@ -31,7 +31,7 @@
 
 
 
-## 6.1 INTRODUCTION  
+## 1. INTRODUCTION  
 
 ### Version Control  
 | Version No | Description of Changes                | Date       |
@@ -67,7 +67,7 @@ Factors affecting user experience, such as mobile compatibility, responsiveness,
 
 ---
 
-## 6.2 FEATURES TO BE TESTED  
+## 2. FEATURES TO BE TESTED  
 This section outlines the main system modules to be tested and the test scope of each module. Detailed test scenarios for each feature will be included in sections 6.5 and 6.6.  
 
 
@@ -174,7 +174,7 @@ This section outlines the main system modules to be tested and the test scope of
 - Error handling for invalid codes  
 
 
-## 6.3 ITEM PASS/FAIL CRITERIA  
+## 3. ITEM PASS/FAIL CRITERIA  
 This section defines the criteria for considering tests as passed or failed. During the quality control process of the project, exit conditions are defined by considering the test success rate, error levels, and the status of priority features.  
 
 ---
@@ -208,7 +208,7 @@ This section defines the criteria for considering tests as passed or failed. Dur
 | The software development process must be completed within the expected time and budget | Required |
 
 
-## 6.4 REFERENCES  
+## 4. REFERENCES  
 This test plan has been prepared based on the following documents and resources:  
 
 1. **Software Requirements Specification (SRS)**  
@@ -233,7 +233,7 @@ This test plan has been prepared based on the following documents and resources:
    - **Description:** Tests related to user activation and password reset steps were verified based on this logical flow.  
 
 
-## 6.5 TEST DESIGN SPECIFICATIONS  
+## 5. TEST DESIGN SPECIFICATIONS  
 
 ---
 
@@ -370,7 +370,7 @@ This test plan has been prepared based on the following documents and resources:
 
 
 
-## 6.6 DETAILED TEST CASES
+## 6. DETAILED TEST CASES
 
 ---
 
