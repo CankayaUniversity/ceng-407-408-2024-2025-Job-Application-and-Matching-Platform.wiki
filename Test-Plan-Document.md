@@ -4,7 +4,15 @@
   - [Overview](#overview)  
   - [Scope](#scope)  
   - [Terminology](#terminology)  
-- [2. FEATURES TO BE TESTED](#2-features-to-be-tested)  
+- [2. FEATURES TO BE TESTED](#2-features-to-be-tested) 
+  - [Authentication Module](#1-authentication-module)
+  - [Profile Management](#2-profile-management)
+  - [Job Advertisement Module](#3-job-advertisement-module)  
+  - [AI Matching System](#4-ai-matching-system)  
+  - [Forum System](#5-forum-system)  
+  - [Admin Panel](#6-admin-panel)  
+  - [Messaging & Appointment](#7-messaging-appointment)  
+  - [Email Service](#8-email-service)
 - [3. ITEM PASS/FAIL CRITERIA](#3-item-passfail-criteria)  
   - [Pass Criteria](#pass-criteria)  
   - [Fail Criteria](#fail-criteria)  
@@ -71,7 +79,7 @@ Factors affecting user experience, such as mobile compatibility, responsiveness,
 This section outlines the main system modules to be tested and the test scope of each module. Detailed test scenarios for each feature will be included in sections 6.5 and 6.6.  
 
 
-## 1. User Registration & Login System (Authentication Module)  
+## 1. Authentication Module  
 **This module includes:**  
 - Registration with email and password (sending email verification code)  
 - Login with JWT token generation and validation  
@@ -98,7 +106,7 @@ This section outlines the main system modules to be tested and the test scope of
 
 ---
 
-## 3. Job Advertisement Management (Job Advertisement Module)  
+## 3. Job Advertisement Module 
 **This module includes:**  
 - Creating, editing, and deleting job advertisements  
 - Fields for job description, conditions, qualifications, salary, etc.  
@@ -111,7 +119,7 @@ This section outlines the main system modules to be tested and the test scope of
 
 ---
 
-## 4. AI-Powered Matching System (AI Matching System)  
+## 4. AI-Powered Matching System   
 **This module includes:**  
 - Job recommendations for candidates  
 - Candidate recommendations for employers  
@@ -124,7 +132,7 @@ This section outlines the main system modules to be tested and the test scope of
 
 ---
 
-## 5. Forum System (Community Forum Module)  
+## 5. Forum System   
 **This module includes:**  
 - Posting in the forum by candidates and employers  
 - Commenting, liking, and replying  
@@ -137,7 +145,7 @@ This section outlines the main system modules to be tested and the test scope of
 
 ---
 
-## 6. Admin Panel (Admin Dashboard)  
+## 6. Admin Panel   
 **This module includes:**  
 - Listing reported content  
 - Deleting posts, banning users  
@@ -150,7 +158,7 @@ This section outlines the main system modules to be tested and the test scope of
 
 ---
 
-## 7. Messaging & Appointment System (Messaging & Appointment)  
+## 7. Messaging & Appointment  
 **This module includes:**  
 - Real-time messaging between users  
 - Proposing and confirming appointment dates  
@@ -162,7 +170,7 @@ This section outlines the main system modules to be tested and the test scope of
 
 ---
 
-## 8. Email Services (Email Services)  
+## 8. Email Services 
 **This module includes:**  
 - Sending verification codes  
 - Password reset emails  
