@@ -200,11 +200,11 @@ This section defines the criteria for considering tests as passed or failed. Dur
 
 ## Exit Criteria  
 
-| Criteria                                                   | State    |
+| Criteria                                                   | Requirements    |
 |------------------------------------------------------------|----------|
 | 100% test cases must be run                                 | Required |
 | At least 95% of high and medium priority test cases must pass | Required |
-| None of the critical errors (% level) must remain in the system | Required |
+| No critical defects should remain in the system | Required |
 | The software development process must be completed within the expected time and budget | Required |
 
 
