@@ -7,3 +7,4 @@
 - [Project Report](Project-Report)
 - [Project Presentation](Project-Presentation)
 - [Test Plan Document](Test-Plan-Document)
+- [User Manual](User-Manual)
