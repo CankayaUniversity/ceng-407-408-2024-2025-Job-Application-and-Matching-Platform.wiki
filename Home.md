@@ -13,6 +13,8 @@ This project aims to develop a web platform that connects job seekers with emplo
 - [Test Plan Document](Test-Plan-Document)
 - [Test Plan Results](Test-Plan-Results)
 - [Project Report-408](Project-Report-‐-408)
+- [Project Poster](Project-Poster)
+
 ### Team Members 
 
 | **Team Members**       | **Student Numbers** | **GitHub**                                  |
