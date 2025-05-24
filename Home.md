@@ -14,7 +14,7 @@ This project aims to develop a web platform that connects job seekers with emplo
 - [Test Plan Results](Test-Plan-Results)
 - [Project Report-408](Project-Report-‐-408)
 - [Project Poster](Project-Poster)
-
+- [Project Video](Project-Video)
 ### Team Members 
 
 | **Team Members**       | **Student Numbers** | **GitHub**                                  |
